@@ -21,4 +21,6 @@ Before actually diving into the updating the code, the following steps need to b
 | .pyc | Python compiled byte code | A .pyc file is not necessary for the Python script to run, but it can improve performance by avoiding the need to recompile the source code every time the script is executed. | For efficiency. |
 | .txt |
 | .log |
+| .prj |
+
 
