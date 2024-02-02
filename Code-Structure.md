@@ -2,6 +2,30 @@
 
 ## 1. Installation
 
+### Python Libraries
+| Library    |   Version | Comments |
+| :--:       |    :--:   | :--: |
+| Python     |    v2.5   | 
+| FreeType   |    2.1.10 |  
+| PyCairo    |    1.2.6-1|
+| PyGObject  |   2.12.3-1|
+| PyGTK      | 2.10.4-1  |
+| Numpy      | 1.0.3     |
+| Scipy      | 0.5.2    |
+| Matplotlib | 0.90.0   |
+| PyWin32 |    214 |
+
+### GTK
+| Library    |   Version | Comments |
+| :--:       |    :--:   | :--: |
+| GTK | 2.10.11 | 
+
+### MATLAB Compilers
+| Library    |   Version | Comments |
+| :--:       |    :--:   | :--: |
+| MCR       |  7.13 | |
+| MCR       |  8.0  | |
+
 Library versions
 Dependencies 
 Marc knows and can be copied from the user manual.
