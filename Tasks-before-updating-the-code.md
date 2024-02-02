@@ -28,4 +28,4 @@ Before actually diving into the updating the code, the following steps need to b
 | .glade |
 | .bmp |
 
-
+## Purpose of different directories in the main directory
