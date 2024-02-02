@@ -17,10 +17,15 @@ Before actually diving into the updating the code, the following steps need to b
 | .c          | C program fles  |   Mostly exported using Matlab .m files to make the code run the code outside Matlab |
 | .txt        | Mostly example data files |
 | .mat        | Matlab data files  |  Created to avoid Matlab reading the txt or csv files rather binary files. | For efficiency |
+| .m.         | Matlab scripts     |
 | .ysd        |                    | the files are using in the python scripts. But they seem to be mostly a replacement for txt files | 
 | .pyc | Python compiled byte code | A .pyc file is not necessary for the Python script to run, but it can improve performance by avoiding the need to recompile the source code every time the script is executed. | For efficiency. |
 | .txt |
 | .log |
 | .prj |
+| .in  |
+| .DLL |
+| .glade |
+| .bmp |
 
 
