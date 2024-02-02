@@ -27,5 +27,10 @@ Before actually diving into the updating the code, the following steps need to b
 | .DLL |
 | .glade |
 | .bmp |
+| .h |
+| .dsp |
+| .dsw |
+| .dev |
+| .am | 
 
 ## Purpose of different directories in the main directory
